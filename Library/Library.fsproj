@@ -6,7 +6,11 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <Compile Include="Library.fs"/>
+        <Compile Include="Domain.fs" />
+        <Compile Include="Book.fs" />
+        <Compile Include="BorrowBook.fs" />
+        <Compile Include="BookRepository.fs" />
+        <Compile Include="BookService.fs" />
     </ItemGroup>
 
 </Project>
