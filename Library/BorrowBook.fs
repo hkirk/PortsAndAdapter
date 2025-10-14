@@ -10,7 +10,6 @@ type BookRepository = {
     }
 
 module BorrowBook =
-
     let borrowBook (repository: BookRepository) (command: BorrowBookCommand) : Async<BorrowBookResult> =
         async {
             let! bookOption = repository.GetBook command.BookId

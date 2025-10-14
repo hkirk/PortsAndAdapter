@@ -23,3 +23,7 @@ type BorrowBookError =
 type BorrowBookResult =
     | Success
     | Failure of BorrowBookError
+    
+type ExternalAvailability =
+    { BookId: BookId
+      AvailableAt: string list }
