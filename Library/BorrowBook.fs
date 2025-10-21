@@ -21,5 +21,6 @@ module BorrowBook =
                     do! repository.UpdateBook updatedBook
                     return Success
                 | Error BookAlreadyBorrowed -> return Failure BookAlreadyBorrowed
+                | Error _ -> return Failure UserNotAllowedToBorrow
         }
         
